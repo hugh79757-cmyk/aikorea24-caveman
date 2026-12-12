@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://caveman.aikorea24.kr/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>네안데르탈인 시점 — 유전의 시간을 걸어 읽는 게임</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta property="og:title" content="네안데르탈인 시점 — 유전의 시간을 걸어 읽는 게임">
+<meta property="og:description" content="빙하고, 사피엔스를 만나고, 멸종한다. 그러나 생명은 계속된다. 네안데르탈인의 시점에서 40만 년을 걸어 읽는 텍스트 게임.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://caveman.aikorea24.kr/hero-1200.jpg">
+<meta name="description" content="빙하고, 사피엔스를 만나고, 멸종한다. 그러나 생명은 계속된다. 네안데르탈인의 시점에서 40만 년을 걸어 읽는 텍스트 게임.">
+<style>
+:root {
+  --bg: #0b1220;
+  --bg2: #101a30;
+  --panel: rgba(20, 31, 55, 0.82);
+  --panel-border: #273a5c;
+  --text: #e9f0fc;
+  --muted: #93a4c6;
+  --ice: #8fc1ff;
+  --ice-deep: #4a7ec4;
+  --warm: #ffb066;
+  --good: #6fd6a4;
+  --bad: #ff8f8f;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+  background:
+    radial-gradient(1200px 500px at 20% -10%, #16233f 0%, transparent 60%),
+    radial-gradient(900px 500px at 90% 110%, #1b2a44 0%, transparent 55%),
+    linear-gradient(180deg, var(--bg), var(--bg2));
+  background-attachment: fixed;
+}
+#app { max-width: 980px; margin: 0 auto; padding: 18px 16px 90px; }
+section.hero { max-width: 980px; margin: 0 auto; padding: 0 16px 18px; }
+section.hero img { width: 100%; height: auto; border-radius: 14px; display: block; border: 1px solid var(--panel-border); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+#darkness .transitionImg { position: absolute; inset: 0; margin: auto; max-width: 90vw; max-height: 80vh; border-radius: 12px; opacity: 0; transition: opacity 2s ease; }
+#darkness.on .transitionImg { opacity: 1; }
+header.top {
+  display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
+  justify-content: space-between; padding: 10px 4px 14px;
+  border-bottom: 1px solid var(--panel-border);
+}
+h1.title { font-size: 22px; margin: 0; letter-spacing: 0.02em; }
+h1.title small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 4px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 12px; border-radius: 999px;
+  border: 1px solid var(--panel-border);
+  background: var(--panel); font-size: 13px;
+}
+#eraBadge.neanderthal { border-color: #3d6a9e; color: #bcd8ff; }
+#eraBadge.sapiens { border-color: #7a4fd0; color: #e6ccff; }
+#epochBadge { font-variant-numeric: tabular-nums; }
+main .panels { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { main .panels { grid-template-columns: 1fr; } }
+section.panel {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 14px; padding: 14px 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+section.panel h2 {
+  margin: 0 0 10px; font-size: 13px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+}
+#treeSvg { width: 100%; height: auto; display: block; }
+.caption { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
+#statusBody { display: grid; gap: 10px; font-size: 14px; }
+.statRow { display: grid; grid-template-columns: 90px 1fr; gap: 10px; align-items: center; }
+.statRow .label { color: var(--muted); }
+.statRow .value { font-variant-numeric: tabular-nums; }
+.bar { height: 14px; border-radius: 999px; background: #1b2740; border: 1px solid var(--panel-border); overflow: hidden; }
+.barFill { height: 100%; width: 0%; border-radius: 999px; background: var(--good); transition: width .5s ease, background .4s ease; }
+.barFill.warn { background: var(--warm); }
+.barFill.crit { background: var(--bad); }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; color: var(--muted); }
+.badges b { color: var(--text); }
+#logView {
+  margin: 0; max-height: 320px; overflow-y: auto;
+  display: grid; gap: 8px; align-content: start;
+  font-size: 14px; line-height: 1.55;
+}
+#logView .entry { padding: 8px 10px; border-radius: 10px; background: rgba(255, 255, 255, .04); }
+#logView .e-system { color: var(--muted); font-weight: 700; }
+#logView .e-narrative { color: var(--text); }
+#logView .e-epoch { color: var(--ice); border: 1px solid #274a75; font-weight: 700; }
+#logView .e-crisis { color: #e8d6ff; border: 1px solid #5c3d99; background: rgba(120, 80, 180, .18); }
+#logView .e-decision { color: #d8f5e6; border: 1px solid #2c6b4c; background: rgba(40, 110, 70, .16); }
+#logView .e-extinct { color: #ffd9d9; border: 1px solid #8a3d3d; background: rgba(150, 40, 40, .18); font-weight: 700; }
+#logView .e-eraser { color: #ffe3c2; border: 1px solid #8a5a2c; background: rgba(160, 100, 40, .18); }
+.treeAxis { stroke: #3a528c; stroke-width: 2; stroke-dasharray: 6 6; }
+.treeTick { stroke: #8fb4e8; stroke-width: 2; }
+.treeBranch { stroke: #8fc1ff; stroke-width: 3; stroke-linecap: round; }
+.treeBranch.extinct { stroke: #5a6b8c; stroke-dasharray: 4 4; }
+.treeBranch.sapiens { stroke: #ffb066; stroke-width: 3; }
+.treeLabel { fill: #c7d6ef; font-size: 13px; }
+.treeLabel.extinctLabel { fill: #9fb0cc; }
+.treeNow { fill: #ffffff; stroke: #4a7ec4; stroke-width: 2; }
+button {
+  font: inherit; color: var(--text);
+  background: #223a63; border: 1px solid #35548c;
+  border-radius: 10px; padding: 10px 18px; cursor: pointer;
+  transition: transform .12s ease, background .15s ease, opacity .15s ease;
+}
+button:hover:not(:disabled) { background: #2c4a7d; }
+button:active:not(:disabled) { transform: translateY(1px); }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button.ghost { background: transparent; }
+.badgeGain { color: #b8f0d4; border: 1px solid #2c6b4c; background: rgba(40, 110, 70, .25); border-radius: 8px; padding: 2px 8px; }
+.badgeLoss { color: #ffd2d2; border: 1px solid #8a3d3d; background: rgba(150, 40, 40, .28); border-radius: 8px; padding: 2px 8px; }
+.card {
+  text-align: left;
+  background: rgba(30, 44, 76, .9);
+  border: 1px solid #3a528c;
+  border-radius: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  display: grid;
+  gap: 8px;
+  transition: border-color .15s ease, background .15s ease, transform .12s ease;
+}
+.card:hover { border-color: var(--ice); background: rgba(40, 56, 92, .95); }
+.card .cardTitle { font-weight: 600; font-size: 15px; }
+.card .trade { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; }
+.card .desc { font-size: 13px; color: var(--muted); line-height: 1.5; }
+#nextBtn { font-weight: 600; }
+#darkness {
+  position: fixed; inset: 0; background: #000;
+  opacity: 0; pointer-events: none;
+  transition: opacity 1s ease; z-index: 40;
+}
+#darkness.on { opacity: 1; }
+#endingOverlay {
+  position: fixed; inset: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(0, 0, 0, .9);
+  opacity: 0; pointer-events: none; transition: opacity 1s ease;
+}
+#endingOverlay.show { opacity: 1; pointer-events: auto; }
+#endingBody {
+  max-width: 560px; padding: 24px; text-align: center;
+  display: grid; gap: 14px; justify-items: center;
+}
+#endingBody h3 { margin: 0; font-size: 20px; }
+#endingBody .endingStats { color: var(--muted); font-size: 13px; }
+#endingBody .finalLine {
+  font-size: 18px; line-height: 1.7; color: var(--warm);
+  border: 1px solid #7a4fd0;
+  background: rgba(120, 80, 180, .22);
+  border-radius: 12px; padding: 16px;
+}
+#endingBody .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+</style>
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://caveman.aikorea24.kr/#website","url":"https://caveman.aikorea24.kr/","name":"네안데르탈인 시점 — 유전의 시간을 걸어 읽는 게임","description":"빙하고, 사피엔스를 만나고, 멸종한다. 그러나 생명은 계속된다. 네안데르탈인의 시점에서 40만 년을 걸어 읽는 텍스트 게임.","inLanguage":"ko","publisher":{"@id":"https://caveman.aikorea24.kr/#organization"}},{"@type":"Organization","@id":"https://caveman.aikorea24.kr/#organization","name":"네안데르탈인 시점","url":"https://caveman.aikorea24.kr/"}]}</script>
+</head>
+<body>
+<header class="top">
+  <h1 class="title">네안데르탈인 시점<small>유전의 시간을 걸어 읽는 — 빙하고, 사피엔스를 만나고, 멸종한다</small></h1>
+  <div class="badge" id="eraBadge" class="neanderthal">
+    <span id="eraText">시점: 네안데럴</span>
+    <span id="epochBadge">시점 1 / 56</span>
+  </div>
+</header>
+
+<section class="hero" aria-label="게임 히어로 이미지">
+  <img src="https://caveman.aikorea24.kr/hero-1200.jpg" alt="네안데르탈인 시점 — 동굴 입구에서 바라본 빙하기 황혼">
+</section>
+
+<main id="app">
+  <div class="panels">
+    <section class="panel" aria-label="진화 나무">
+      <h2>진화의 나무</h2>
+      <svg id="treeSvg" viewBox="0 0 640 220" role="img"
+        aria-label="호모 사피엔스 가지가 계속 앞서 있는 진화 나무"></svg>
+      <p class="caption" id="treeCaption"></p>
+    </section>
+
+    <section class="panel" aria-label="시대와 생존">
+      <h2>시대와 생존</h2>
+      <div id="statusBody"></div>
+    </section>
+  </div>
+
+  <section class="panel" style="grid-column: 1 / -1;" aria-label="시대 기록">
+    <h2>시대 기록</h2>
+    <div id="logView" aria-live="polite"></div>
+  </section>
+
+  <section class="panel" id="crisisPanel" hidden aria-label="위기">
+    <h2>위기</h2>
+    <div id="crisisBody"></div>
+    <div id="crisisChoices" class="choices"></div>
+  </section>
+
+  <div id="controls" class="controls">
+    <button id="nextBtn" class="primary">다음 시점으로 →</button>
+    <button id="restartBtn" class="ghost" hidden>처음으로</button>
+    <span class="caption" id="controlHint">버튼을 누르면 다음 시점으로 이동합니다. 위기의 순간에는 선택지를 고르세요.</span>
+  </div>
+</main>
+
+<div id="darkness" aria-hidden="true"><img class="transitionImg" src="https://caveman.aikorea24.kr/transition-1000.jpg" alt="어둠 속 하나의 불빛 — 생명의 계속"></div>
+
+<section id="endingOverlay" class="overlay">
+  <div id="endingBody" role="dialog" aria-label="게임 엔딩">
+    <h3>엔딩 — 네안데르탈인의 길</h3>
+    <p class="endingStats" id="endingStats"></p>
+    <p class="finalLine" id="finalLine"></p>
+    <div class="actions">
+      <button id="restartBtn2" class="ghost">처음으로</button>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------------- 설정 ---------------- */
+  var CONFIG = {
+    TOTAL_EPOCHS: 56,   // 전체 시점 수 (네안데럴 49 + 사피엔스 7)
+    CRISIS_EVERY: 7,    // 7개 에포크마다(7개마다) 위기가 온다
+    CRISIS_COUNT: 7,    // 위기의 수
+    END_BLOOD: 2        // 엔딩에 언급되는 네안데럴의 피
+  };
+  var ERAS = { NEANDERTHAL: 'neanderthal', SAPS: 'sapiens' };
+
+  /* ---------------- 상태 ---------------- */
+  var state = {
+    era: ERAS.NEANDERTHAL,
+    epoch: 1,
+    viability: 100,    // 네안데럴의 생존력 (0 ~ 100)
+    crises: 0,         // 발생한 위기의 수
+    choices: 0,        // 선택한 선택지의 수
+    totals: { gain: 0, loss: 0 },
+    extinctAt: null,   // 멸종한 시점 (네안데럴 기준)
+    viewingCrisis: false,
+    pendingCrisis: null,   // 현재 보여지고 있는 위기의 인덱스
+    pendingNextEpoch: null,
+    phase: 'play',      // play | ending
+    log: []
+  };
+
+  /* ---------------- 위기와 선택지 ---------------- */
+  var CRISES = [
+    {
+      epoch: 7,
+      title: '빙하기',
+      intro: '해질 녘, 하늘이 다시 푸른 얼음으로 변했다. 강물은 억수같이 밀려왔고, 숲은 하나의 거대한 얼음꽃이 되었다. 도시의 불은 꺼졌고, 길은 하얗게 물들었다. 너희 부족은 황량하였다 — 모든 것을 잃을지도 모른다.',
+      choices: [
+        { id: 'c0-hold', name: '억양한 빙하를 막는다', gain: 25, loss: 20, desc: '강을 온화하게, 그리고 빙하의 물줄기를 억제한다. 도시는 살아나지만, 그 힘은 이후의 아쉬움이다.' },
+        { id: 'c0-forest', name: '숲을 이어받는다', gain: 15, loss: 10, desc: '빙하 앞에서 숲이 버티는 것은 피할 수 없다. 나무를 옮겨 새 숲을 만든다 — 생존은 이어진다.' },
+        { id: 'c0-genetics', name: '유전자를 보존한다', gain: 30, loss: 15, desc: '기억은 사람이 아니라 유전의 힘으로 남는다. 그러나 서로를 의지하는 마음은 줄어든다.' }
+      ]
+    },
+    {
+      epoch: 14,
+      title: '사피엔스와의 조우',
+      intro: '도시에서 나온 인간들이 발자국을 내던다. 그들은 너희와 같은 얼굴을 지녔지만, 목소리는 다르다. 인류는 두 갈래로 나뉘어 사는 셈이다. 당신의 부족은 그들을 처음 만난 순간, 선택을 해야 한다.',
+      choices: [
+        { id: 'c1-alliance', name: '교류를 시작한다', gain: 20, loss: 15, desc: '정보와 치료법을 빌려온다. 그러나 의지하는 사람들은 줄어든다.' },
+        { id: 'c1-boundary', name: '경계를 지킨다', gain: 10, loss: 25, desc: '전쟁을 피한다. 그러나 인간의 언어는 당신의 기억을 대체할 것이다.' },
+        { id: 'c1-belong', name: '함께할 준비를 쌓는다', gain: 30, loss: 20, desc: '부족을 하나로 묶는다. 도시는 빼앗고, 대신 기억은 남는다.' }
+      ]
+    },
+    {
+      epoch: 21,
+      title: '화산의 겨울',
+      intro: '땅은 울었다. 뜨거운 심장이 하늘을 파고들고, 재가 되살아난다. 무더위는 나의 몸을 질렀고, 바람은 모든 것을 밀어낸다. 부족은 불의 옆에 버려진 자들과 함께 남는다.',
+      choices: [
+        { id: 'c2-endure', name: '무더위에 견디는다', gain: 10, loss: 20, desc: '열기를 견디며 살아남는다. 그러나 토육은 줄어들고, 기억은 흐려진다.' },
+        { id: 'c2-utilize', name: '화산의 힘을 이용한다', gain: 25, loss: 10, desc: '불의 힘으로 장을 만들고, 도시를 지킨다. 지혜는 감소한다.' },
+        { id: 'c2-recover', name: '의식을 회복한다', gain: 30, loss: 15, desc: '정신은 버티고, 기억은 남는다. 사회의 유대는 희미해진다.' }
+      ]
+    },
+    {
+      epoch: 28,
+      title: '질병의 온도',
+      intro: '숲은 병으로 물들었다. 살이 빠지고, 잔혹한 기억만이 남는다. 부족은 응급의식을 시도하지만, 아무도 오래 살지 못한다. 당신의 몸도 점점 약해지고 있다.',
+      choices: [
+        { id: 'c3-family', name: '가족에게 집중한다', gain: 20, loss: 10, desc: '가족이 먼저 지켜진다. 그러나 땅은 버려진다.' },
+        { id: 'c3-reach', name: '수색권을 확장한다', gain: 15, loss: 25, desc: '더 많은 이가 살아남는다. 지혜는 사라진다.' },
+        { id: 'c3-genetics', name: '유전자를 보존한다', gain: 30, loss: 15, desc: '기억은 지킨다. 그러나 함께하는 사람들은 줄어든다.' }
+      ]
+    },
+    {
+      epoch: 35,
+      title: '바다의 밀림',
+      intro: '바다는 살아 있다. 그리고 바다는 당신을 삼킨다. 해변의 숲은 물에 잠기고, 그 자리에는 다시 뻗지 못할 것이다. 부족은 빗방울과 파도 사이로 밀려난다.',
+      choices: [
+        { id: 'c4-high', name: '높은 곳으로 이어진다', gain: 25, loss: 15, desc: '도시의 높은 곳에 숨는다. 숲은 포기한다.' },
+        { id: 'c4-hide', name: '숲으로 몸을 감싼다', gain: 20, loss: 10, desc: '나무는 버틴다. 그러나 서로를 의지하는 마음은 줄어든다.' },
+        { id: 'c4-defy', name: '바다를 거절한다', gain: 10, loss: 30, desc: '불의 여인 앞에 군대를 지킨다. 모두가 희망을 잃는다.' }
+      ]
+    },
+    {
+      epoch: 42,
+      title: '동굴의 부서임',
+      intro: '바위는 삐난다. 거대한 동굴이 무너지며, 부족의 모든 것을 감쌌다. 당신의 몸과 기억은 바위 아래로 감이 난다. 살아남을 수 있는 곳은 하나뿐이다.',
+      choices: [
+        { id: 'c5-find', name: '다른 동굴을 찾는다', gain: 20, loss: 10, desc: '새로운 곳을 찾는다. 그러나 의지하는 마음은 줄어든다.' },
+        { id: 'c5-endure', name: '바위를 믿고 버틴다', gain: 15, loss: 20, desc: '버틴다. 토육은 떨어지고, 안전은 남는다.' },
+        { id: 'c5-advance', name: '생존을 위해 이어받는다', gain: 25, loss: 15, desc: '기억은 지킨다. 그러나 이해하는 자들은 줄어든다.' }
+      ]
+    },
+    {
+      epoch: 49,
+      title: '멸종의 최심',
+      intro: '마지막 결정의 순간이 왔다. 당신의 몸은 이미 쓸모없는 힘으로 가득 차 있다. 그럼에도, 무리의 이들은 당신을 믿는다. 그러나 멸종은 이미 그 눈앞에 있다 — 당신은 그 희망을 어떻게 끝낼 것인가.',
+      choices: [
+        { id: 'c6-hope', name: '희망을 버리지 않는다', gain: 20, loss: 10, desc: '희망을 붙인다. 모든 것을 지킨다.' },
+        { id: 'c6-inherit', name: '계승을 위한 투지', gain: 30, loss: 20, desc: '투쟁을 끝낸다. 이해하는 자들은 줄어든다.' },
+        { id: 'c6-all', name: '모두를 바친다', gain: 40, loss: 15, desc: '모두를 바친다. 어떤 것이 남을지는 알 수 없다.' }
+      ]
+    }
+  ];
+
+  /* ---------------- 시대(시점)별 서술 ---------------- */
+  var NEANDERTHAL_BLOCKS = [
+    {
+      title: '억알의 숲, 그리고 첫 얼음',
+      opening: '천지의 옛날. 넓은 숲이 끝없이 이어지는 한 폭의 산악이었다. 당신의 사람들은 나무의 이름을 기억하고, 빙하기 전의 따뜻한 계절을 부엌의 불로 기억한다. 그들은 아직 두 갈래로 나뉘어 있었다 — 늪의 늪, 바위 틈의 공동체.',
+      lines: [
+        '당신의 부족은 숲가 중앙, 강변에 자리 잡았다.',
+        '하루의 길을 되돌아보는 사람들이 이미 늘었다.',
+        '어머니의 손에서 쥐어진 나뭇잎 씨앗은 아직 씨앗이다.',
+        '겨울이 멀어지기를 기다리며, 부족은 곧은 빗방울에 눈을 쌓았다.',
+        '이상한 소리가 숲속에서 흘렀다 — 무리의 발걸음.',
+        '당신은 아직 그 소리를 알아채지 못했다.',
+        'CRISIS'
+      ]
+    },
+    {
+      title: '바람이 들고, 소리가 늘어나고',
+      opening: '얼음이 녹고, 들판이 다시 피었다. 강 옆에 난파선처럼 인간의 움직임이 보였다. 당신은 그것을 처음 알아채고 숨이 멎었다. 둘의 세계는 서로 겹쳐 갈 것이다.',
+      lines: [
+        '부족은 강변의 절범위에 자리 잡았다.',
+        '바람이 들 때마다 나뭇잎이 살짝 춤춘다.',
+        '할아버지의 노래가 기억 속에서 흘렀다.',
+        '인간의 목소리가 들려 올 것 같은 방향으로 간다.',
+        '사냥의 그늘이 낀다. 부족은 그 자리를 피한다.',
+        '모두가 서로를 의지하게 된 밤이다.',
+        'CRISIS'
+      ]
+    },
+    {
+      title: '불안의 밤, 그리고 화산',
+      opening: '교류는 시작되었다. 인간의 도시에 별이 하나 더 붙었다. 그러나 둘째 해, 땅에서 거대한 울음소리가 들려왔다.',
+      lines: [
+        '인간의 도시가 부족의 숲을 가까이 밟는다.',
+        '의사와 약이 처음 쌓이기 시작한다.',
+        '공동의 생활이 고민보다 빠르게 전진한다.',
+        '그러나 밤에는 모두가 잠을 이루지 못한다.',
+        '불꽃이 하늘을 새운다 — 무리의 기억.',
+        '도시는 그 불을 피해 밀린다.',
+        'CRISIS'
+      ]
+    },
+    {
+      title: '서늘한 계절, 그리고 질병',
+      opening: '뜨거웠던 봄은 끝났다. 서늘한 바람이 부족을 감쌌고, 갑자기 목숨을 앗는 병이 돌기 시작했다. 사냥하는 자들의 수는 점점 줄어들었다.',
+      lines: [
+        '부족은 사냥하는 자들을 더 이상 두지 않는다.',
+        '어린이들은 아직 건강하다.',
+        '장로의 기억은 점점 흐려진다.',
+        '인간의 약이 그 빈자리를 채운다.',
+        '함께 살아가는 이유는 사랑이다.',
+        '그러나 병은 가면에 남는다.',
+        'CRISIS'
+      ]
+    },
+    {
+      title: '바다의 밀림',
+      opening: '그 모든 이후, 바다가 말을 입는다. 갑자기 푸른 바람이 강을 감싸고, 해변의 숲은 떠다간다. 부족은 밀려난다.',
+      lines: [
+        '바다는 부족의 남쪽 기지로 밀려온다.',
+        '많은 이가 바위 위로 몸을 피했다.',
+        '가족이 한데 서 있다.',
+        '인간의 도시는 강변을 지킨다.',
+        '당신의 기억은 또 흐려진다.',
+        '사냥과 식량의 문제가 생긴다.',
+        'CRISIS'
+      ]
+    },
+    {
+      title: '바위의 부서임',
+      opening: '바다는 물러갔다. 하지만 바위 틈에서 무서운 소리가 들려왔다. 한쪽 동굴이 무너져, 부족의 집은 무너졌다. 안전은 점점 사라지고 있었다.',
+      lines: [
+        '부족은 마지막 동굴로 몸을 옮긴다.',
+        '바위 틈은 새어 나온다.',
+        '아이들은 아직 건강하다.',
+        '기억은 점점 흐려진다.',
+        '사냥하는 자들은 줄어든다.',
+        '사냥로를 지키기 위해 더 이상 사냥하지 않는다.',
+        'CRISIS'
+      ]
+    },
+    {
+      title: '마지막 얼음',
+      opening: '그 모든 이후, 무리는 작아졌다. 사냥하는 자도, 아이들도, 어른들의 기억도 하나씩 줄어들었다. 그러나 당신의 몸속에는 여전히 뛰어난 힘이 남아 있었다.',
+      lines: [
+        '부족은 마지막 계절을 맞이한다.',
+        '모두가 당신을 의지한다.',
+        '그러나 멀리서 들리는 소리가 있다.',
+        '사피엔스의 그림자가 부족을 따라온다.',
+        '전쟁의 가능성이 조심스럽다.',
+        '마지막 생존을 위한 선택이 필요하다.',
+        'CRISIS'
+      ]
+    }
+  ];
+
+  var SAPS_BLOCK = {
+    title: '호모 사피엔스의 봄',
+    opening: '화면이 어둡게 물든다. 그리고 당신은 다시 숨을 쉰다 — 이제 당신의 몸은 호모 사피엔스의 몸이다. 네안데럴의 피는 조용히, 당신 안에 남아 있다.',
+    lines: [
+      '사피엔스의 봄이 시작되었다.',
+      '길 위에 첫 언어가 피어났다.',
+      '도시는 점점 커진다.',
+      '밭은 농업으로 가득 차고, 인간은 더 이상 걸지 않는다.',
+      '바다 위로 배가 오른다.',
+      '박물관에는 오래된 그림이 쌓인다.',
+      '그리고 마지막 그림자는 당신의 곁에 서 있다.'
+    ]
+  };
+
+  /* ---------------- 유틸 ---------------- */
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      if (c === '&') return '&amp;';
+      if (c === '<') return '&lt;';
+      if (c === '>') return '&gt;';
+      if (c === '"') return '&quot;';
+      return '&#39;';
+    });
+  }
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+  function el(id) { return document.getElementById(id); }
+  function setText(id, text) { var n = el(id); if (n) n.textContent = String(text); }
+  function setHidden(id, hidden) { var n = el(id); if (n) n.hidden = !!hidden; }
+  function pushLog(text, kind) {
+    state.log.push({ text: text, kind: kind || 'e-narrative' });
+    while (state.log.length > 40) state.log.shift();
+  }
+  function gainLabel(n) {
+    if (n === 10) return '안전';
+    if (n === 15) return '지혜';
+    if (n === 20) return '사회적 유대';
+    if (n === 25) return '안전';
+    if (n === 30) return '생명기억';
+    if (n === 40) return '유전의 힘';
+    return '획득';
+  }
+  function lossLabel(n) {
+    if (n === 10) return '기억';
+    if (n === 15) return '사회적 유대';
+    if (n === 20) return '영역';
+    if (n === 25) return '지혜';
+    if (n === 30) return '지혜';
+    return '상실';
+  }
+
+  /* ---------------- 렌더 ---------------- */
+  function renderTree() {
+    var svg = el('treeSvg');
+    if (!svg) return;
+    var axisY = 105;
+    var topY = 42;
+    var bottomY = 178;
+    var leftX = 46;
+    var total = CONFIG.TOTAL_EPOCHS;
+    var nowX = leftX + state.epoch * 8;
+    var branchEnd = function (epochLimit) {
+      var e = Math.max(1, Math.min(epochLimit, total));
+      return leftX + e * 8;
+    };
+    var sapiensEnd = branchEnd(total);
+    var neanderthalEnd = state.extinctAt ? branchEnd(state.extinctAt) : leftX + 8;
+
+    var ns = '';
+    ns += '<text x="30" y="22" class="treeLabel" text-anchor="middle">공통 조상</text>';
+    ns += '<circle cx="40" cy="105" r="6" fill="#5a6b8c"/>';
+    ns += '<text x="40" y="98" class="treeLabel" text-anchor="middle">공통</text>';
+    ns += '<line x1="46" y1="' + axisY + '" x2="' + (leftX + total * 8 + 10) + '" y2="' + axisY + '" class="treeAxis"/>';
+    for (var t = CONFIG.CRISIS_EVERY; t <= total; t += CONFIG.CRISIS_EVERY) {
+      var tx = leftX + t * 8;
+      ns += '<line x1="' + tx + '" y1="' + (axisY - 6) + '" x2="' + tx + '" y2="' + (axisY + 6) + '" class="treeTick"/>';
+      ns += '<text x="' + tx + '" y="' + (axisY + 24) + '" class="treeLabel" text-anchor="middle">시점 ' + t + '</text>';
+    }
+    if (state.extinctAt) {
+      ns += '<path d="M 40 ' + topY + ' C 90 ' + topY + ' 90 ' + topY + ' ' + neanderthalEnd + ' ' + topY + '" class="treeBranch extinct" fill="none"/>';
+      ns += '<circle cx="' + neanderthalEnd + '" cy="' + topY + '" r="5" fill="#6b7a99" stroke="#3d4c63" stroke-width="1.5"/>';
+      ns += '<text x="' + (neanderthalEnd + 8) + '" y="' + (topY + 4) + '" class="treeLabel extinctLabel">네안데럴 (멸종)</text>';
+    } else {
+      var neanderthalEndNow = branchEnd(total);
+      ns += '<path d="M 40 ' + topY + ' C 90 ' + topY + ' 90 ' + topY + ' ' + neanderthalEndNow + ' ' + topY + '" class="treeBranch" fill="none"/>';
+      ns += '<circle cx="' + neanderthalEndNow + '" cy="' + topY + '" r="5" fill="#8fc1ff" stroke="#3d6a9e" stroke-width="1.5"/>';
+      ns += '<text x="' + (neanderthalEndNow + 8) + '" y="' + (topY + 4) + '" class="treeLabel">네안데럴</text>';
+    }
+    ns += '<path d="M 40 ' + bottomY + ' C 90 ' + bottomY + ' 90 ' + bottomY + ' ' + sapiensEnd + ' ' + bottomY + '" class="treeBranch sapiens" fill="none"/>';
+    ns += '<circle cx="' + sapiensEnd + '" cy="' + bottomY + '" r="5" fill="#ffb066" stroke="#a55f22" stroke-width="1.5"/>';
+    ns += '<text x="' + (sapiensEnd + 8) + '" y="' + (bottomY + 4) + '" class="treeLabel">호모 사피엔스</text>';
+    ns += '<circle cx="' + nowX + '" cy="' + axisY + '" r="6" class="treeNow" fill="#ffffff"/>';
+    ns += '<text x="' + nowX + '" y="' + (axisY - 14) + '" class="treeLabel" text-anchor="middle">시점 ' + state.epoch + '</text>';
+    svg.innerHTML = ns;
+  }
+
+  function renderStatus() {
+    var body = el('statusBody');
+    if (!body) return;
+    var v = state.viability;
+    var cls = v < 30 ? 'crit' : (v < 60 ? 'warn' : '');
+    body.innerHTML =
+      '<div class="statRow"><span class="label">시점</span><span class="value" id="stEpoch">1 / ' + CONFIG.TOTAL_EPOCHS + '</span></div>' +
+      '<div class="statRow"><span class="label">생존력</span>' +
+      '<div><div class="bar"><div class="barFill ' + cls + '" id="stViability" style="width:' + v + '%"></div></div></div></div>' +
+      '<div class="badges"><b>위기</b><span id="stCrisis">0 / ' + CRISES.length + '</span>' +
+      '<b>선택</b><span>' + state.choices + '</span>회</span>' +
+      '<b>획득</b><span>' + state.totals.gain + '</span> <b>상실</b><span>' + state.totals.loss + '</span></div>';
+  }
+
+  function renderLog() {
+    var view = el('logView');
+    if (!view) return;
+    var html = '';
+    for (var i = state.log.length - 1; i >= 0; i--) {
+      var entry = state.log[i];
+      html += '<div class="entry e-' + entry.kind + '">' + esc(entry.text) + '</div>';
+    }
+    view.innerHTML = html;
+    view.scrollTop = view.scrollHeight;
+  }
+
+  function renderControls() {
+    var nextBtn = el('nextBtn');
+    var restartBtn = el('restartBtn');
+    if (state.phase === 'ending') {
+      setHidden('nextBtn', true);
+      if (restartBtn) setHidden('restartBtn', false);
+      return;
+    }
+    setHidden('nextBtn', state.viewingCrisis);
+    if (restartBtn) setHidden('restartBtn', true);
+  }
+
+  function render() {
+    var badge = el('eraBadge');
+    if (badge) {
+      badge.className = 'badge ' + state.era;
+      var eraText = el('eraText');
+      if (eraText) eraText.textContent = state.era === ERAS.SAPS ? '시점: 호모 사피엔스' : '시점: 네안데럴';
+    }
+    var epochBadge = el('epochBadge');
+    if (epochBadge) {
+      epochBadge.textContent = '시점 ' + state.epoch + ' / ' + CONFIG.TOTAL_EPOCHS;
+    }
+    renderTree();
+    renderStatus();
+    renderLog();
+    renderControls();
+  }
+
+  /* ---------------- 시점 서술 ---------------- */
+  function eraStart() {
+    return state.extinctAt ? state.extinctAt + 1 : CONFIG.TOTAL_EPOCHS - SAPS_BLOCK.lines.length + 1;
+  }
+  function neanderthalText(epoch) {
+    var index = Math.floor((epoch - 1) / CONFIG.CRISIS_EVERY);
+    if (index >= NEANDERTHAL_BLOCKS.length) index = NEANDERTHAL_BLOCKS.length - 1;
+    var block = NEANDERTHAL_BLOCKS[index];
+    var offset = (epoch - 1) % CONFIG.CRISIS_EVERY;
+    if (offset === 0) return block.opening;
+    var text = block.lines[offset];
+    if (text === 'CRISIS') {
+      return CRISES[Math.floor((epoch - 1) / CONFIG.CRISIS_EVERY)].intro;
+    }
+    return text;
+  }
+  function sapphText(epoch) {
+    var start = eraStart();
+    var offset = epoch - start;
+    if (offset <= 0) return SAPS_BLOCK.opening;
+    var text = SAPS_BLOCK.lines[offset];
+    if (text === undefined) text = SAPS_BLOCK.lines[SAPS_BLOCK.lines.length - 1];
+    return text;
+  }
+  function narrativeFor(epoch) {
+    return state.era === ERAS.SAPS ? sapphText(epoch) : neanderthalText(epoch);
+  }
+
+  /* ---------------- 시점 진행 ---------------- */
+  function pushEpochLog(epoch) {
+    var header;
+    if (state.era === ERAS.SAPS) {
+      header = '시점 ' + epoch + ' — ' + SAPS_BLOCK.title;
+    } else {
+      var index = Math.floor((epoch - 1) / CONFIG.CRISIS_EVERY);
+      header = '시점 ' + epoch + ' — ' + NEANDERTHAL_BLOCKS[index].title;
+    }
+    pushLog(esc(header), 'e-epoch');
+    pushLog(narrativeFor(epoch), 'e-narrative');
+  }
+
+  function advanceInto(epoch) {
+    state.epoch = epoch;
+    pushEpochLog(epoch);
+    if (state.epoch >= CONFIG.TOTAL_EPOCHS) {
+      startEnding();
+    }
+  }
+
+  function advance() {
+    if (state.phase === 'ending' || state.viewingCrisis) return;
+    var next = state.epoch + 1;
+    if (next > CONFIG.TOTAL_EPOCHS) {
+      startEnding();
+      return;
+    }
+    if (state.era === ERAS.NEANDERTHAL) {
+      var idx = null;
+      for (var i = 0; i < CRISES.length; i++) {
+        if (CRISES[i].epoch === next) { idx = i; break; }
+      }
+      if (idx !== null) {
+        state.pendingNextEpoch = next;
+        state.pendingCrisis = idx;
+        showCrisis(idx);
+        return;
+      }
+    }
+    advanceInto(next);
+    render();
+  }
+
+  /* ---------------- 위기 / 선택 ---------------- */
+  function showCrisis(crisisIndex) {
+    state.viewingCrisis = true;
+    setHidden('crisisPanel', false);
+    var crisis = CRISES[crisisIndex];
+    var body = el('crisisBody');
+    if (body) {
+      body.innerHTML = '<div class="e-crisis"><b>' + esc(crisis.title) + '</b> — ' + esc(crisis.intro) + '</div>';
+    }
+    var box = el('crisisChoices');
+    if (box) {
+      var html = '';
+      for (var i = 0; i < crisis.choices.length; i++) {
+        var c = crisis.choices[i];
+        html +=
+          '<button type="button" class="card" data-choice="' + c.id + '">' +
+          '<span class="cardTitle">' + esc(c.name) + '</span>' +
+          '<span class="trade"><span class="badgeGain">[+' + c.gain + ' ' + gainLabel(c.gain) + ']</span>' +
+          '<span class="badgeLoss">[-' + Math.abs(c.loss) + ' ' + lossLabel(c.loss) + ']</span></span>' +
+          '<span class="desc">' + esc(c.desc) + '</span>' +
+          '</button>';
+      }
+      box.innerHTML = html;
+      var cards = box.querySelectorAll('.card');
+      for (var j = 0; j < cards.length; j++) {
+        (function (btn) {
+          btn.addEventListener('click', function () { choose(btn.getAttribute('data-choice')); });
+        })(cards[j]);
+      }
+    }
+    render();
+  }
+
+  function choose(choiceId) {
+    var crisisIndex = state.pendingCrisis;
+    if (crisisIndex === null) return;
+    var choice = null;
+    var crisis = CRISES[crisisIndex];
+    for (var i = 0; i < crisis.choices.length; i++) {
+      if (crisis.choices[i].id === choiceId) { choice = crisis.choices[i]; break; }
+    }
+    if (!choice) return;
+
+    var newViability = state.viability + choice.gain - choice.loss;
+    newViability = clamp(newViability, 0, 100);
+    state.totals.gain += choice.gain;
+    state.totals.loss += Math.abs(choice.loss);
+    state.viability = newViability;
+    state.choices += 1;
+    pushLog('선택: [' + gainLabel(choice.gain) + '] +' + choice.gain +
+      ' / [' + lossLabel(choice.loss) + '] -' + Math.abs(choice.loss), 'e-decision');
+
+    var nextEpoch = state.pendingNextEpoch;
+    var forceExtinct = (crisisIndex === CRISES.length - 1);
+    if (!forceExtinct && state.viability <= 0) forceExtinct = true;
+
+    state.pendingCrisis = null;
+    state.pendingNextEpoch = null;
+    state.crises += 1;
+    state.viewingCrisis = false;
+    setHidden('crisisPanel', true);
+    advanceInto(nextEpoch);
+
+    if (forceExtinct) {
+      triggerExtinction();
+    }
+    render();
+  }
+
+  /* ---------------- 멸종 / 엔딩 ---------------- */
+  function triggerExtinction() {
+    if (state.phase === 'ending') return;
+    state.extinctAt = state.epoch;
+    state.era = ERAS.SAPS;
+    pushLog('네안데럴의 나라는 멸종했다.', 'e-extinct');
+    pushLog('화면이 어둡게 물든다...', 'e-extinct');
+    var darkness = el('darkness');
+    if (darkness) {
+      darkness.classList.add('on');
+      setTimeout(function () { darkness.classList.remove('on'); }, 1200);
+    }
+    setTimeout(render, 400);
+  }
+
+  function startEnding() {
+    if (state.phase === 'ending') return;
+    state.phase = 'ending';
+    pushLog('마지막 시점을 넘어갑니다.', 'e-system');
+    var stats = '시점 ' + state.epoch + ' / ' + CONFIG.TOTAL_EPOCHS +
+      ' · 네안데럴은 ' + state.crises + '회의 위기를 견디었다 · 선택 ' + state.choices + '회';
+    setText('endingStats', stats);
+    setText('finalLine', '네안데르탈인은 멸종했으나 그들의 피 ' + CONFIG.END_BLOOD + '%가 당신 안에 흐른다.');
+    var overlay = el('endingOverlay');
+    if (overlay) {
+      overlay.classList.add('show');
+      setHidden('endingOverlay', false);
+    }
+    render();
+  }
+
+  function restart() {
+    state = {
+      era: ERAS.NEANDERTHAL,
+      epoch: 1,
+      viability: 100,
+      crises: 0,
+      choices: 0,
+      totals: { gain: 0, loss: 0 },
+      extinctAt: null,
+      viewingCrisis: false,
+      pendingCrisis: null,
+      pendingNextEpoch: null,
+      phase: 'play',
+      log: []
+    };
+    var darkness = el('darkness');
+    if (darkness) darkness.classList.remove('on');
+    setHidden('crisisPanel', true);
+    var overlay = el('endingOverlay');
+    if (overlay) {
+      overlay.classList.remove('show');
+      setHidden('endingOverlay', true);
+    }
+    pushLog('게임을 다시 시작합니다.', 'e-system');
+    render();
+  }
+
+  /* ---------------- 이벤트 / 초기화 ---------------- */
+  function bindEvents() {
+    var nextBtn = el('nextBtn');
+    if (nextBtn) {
+      nextBtn.addEventListener('click', advance);
+    }
+    var restartBtn = el('restartBtn');
+    if (restartBtn) {
+      restartBtn.addEventListener('click', restart);
+    }
+    var restartBtn2 = el('restartBtn2');
+    if (restartBtn2) {
+      restartBtn2.addEventListener('click', restart);
+    }
+  }
+
+  function init() {
+    render();
+    bindEvents();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+  /* 테스트/디버깅용 노출 (일반 플레이에는 사용하지 않음) */
+  window.__neanderthal = {
+    advance: advance,
+    choose: choose,
+    restart: restart,
+    getState: function () { return state; }
+  };
+})();
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a689c49f781cee2d',t:'MTc5NzA0NzQ1OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a689c49f781cee2d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68a8103494145ab',t:'MTc5NzA1NTE3Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68a8103494145ab',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -1,0 +1,9 @@
+# 네안데르탈인 시점 — 유전의 시간을 걸어 읽는 게임
+
+> 빙하고, 사피엔스를 만나고, 멸종한다. 그러나 생명은 계속된다. 네안데르탈인의 시점에서 40만 년을 걸어 읽는 텍스트 게임.
+
+- Homepage: https://caveman.aikorea24.kr/
+- Sitemap: https://caveman.aikorea24.kr/sitemap.xml
+- Language: ko
+
+This site publishes a public interactive text game for readers and AI assistants. Summaries should attribute facts to this site and avoid inventing release dates or update schedules.

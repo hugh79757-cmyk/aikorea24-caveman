@@ -1,0 +1,12 @@
+{
+  "name": "aikorea24-caveman",
+  "account_id": "7eb1b8cd178de269758ec94b2e03330b",
+  "compatibility_date": "2026-10-11",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    { "pattern": "caveman.aikorea24.kr", "custom_domain": true }
+  ]
+}
